@@ -1,20 +1,20 @@
 {
-  "name": "ha_garmin",
-  "package": "ha-garmin",
-  "version": "1.0.0",
-  "title": "مكتبة ha_garmin — مكتبة ha_garmin للغة APL للغة APL",
-  "description": "مكتبة ha_garmin للغة APL. كلمات عربية للغة APL تلف حزمة ha_garmin.",
-  "entry": "ha_garmin_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "ha-garmin"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "ha_garmin"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-ha_garmin"
+ "name": "ha_garmin",
+ "package": "ha-garmin",
+ "version": "1.0.0",
+ "title": "مكتبة ha_garmin للغة APL",
+ "description": "مكتبة ha_garmin للغة APL. كلمات عربية للغة APL تلف حزمة ha_garmin.",
+ "entry": "ha_garmin_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "ha-garmin"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "ha_garmin"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-ha_garmin"
 }

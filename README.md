@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة ha_garmin للغة APL
 
 مكتبة ha_garmin للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `ha_garmin`.
